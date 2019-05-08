@@ -39,8 +39,8 @@
     ]
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "format": "prettier --single-quote --write '{src,test}/**/*.{js,jsx,json,scss}'",
     "format:check": "prettier --single-quote --list-different \"{src,test}/**/*.js\"",
